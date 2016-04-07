@@ -1,7 +1,6 @@
 # Welcome to the yii2-gallery wiki!
 
 Sample view:
+![](https://raw.githubusercontent.com/onmotion/yii2-gallery/master/samples/sample1.jpg)
 
-<img src="https://github.com/onmotion/yii2-gallery/blob/master/samples/sample1.jpg"width="800" />
-
-<img src="https://github.com/onmotion/yii2-gallery/blob/master/samples/sample2.jpg"width="800" />
+![](https://raw.githubusercontent.com/onmotion/yii2-gallery/master/samples/sample2.jpg)
